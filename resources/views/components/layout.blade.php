@@ -12,6 +12,10 @@
             <x-navigation />
         </header>
 
+        <main>
+            {{ $slot }}
+        </main>
+
         <sidebar>
             @if (session('status'))
                 <div class="status-message">
@@ -19,10 +23,6 @@
                 </div>
             @endif
         </sidebar>
-
-        <main>
-            {{ $slot }}
-        </main>
 
         <footer>
             &copy; Ventspils Tehnikums 2025

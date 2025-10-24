@@ -13,13 +13,13 @@
         </div>
     @endif
 
-    <form action="{{ route('products.store') }}" method="post">
+    <form action="{{ route('products/store') }}" method="post">
         @csrf
-        @method('PATCH')
+        @method('POST')
 
-        <input type="text" name="name" value="{{ old('name') }}" placeholder="Product name">
-        <input type="number" name="quantity" value="{{ old('quantity') }}" placeholder="Quantity">
-        <textarea name="content" placeholder="Product description">{{ old('description') }}</textarea>
+        <input type="text" name="name" placeholder="Product name">
+        <input type="number" name="quantity" placeholder="Quantity">
+        <textarea name="description" placeholder="Product description"></textarea>
         <input type="submit" value="Submit">
     </form>
 </x-layout>
